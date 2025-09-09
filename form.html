@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        body{
+            font-family:arial;
+            background:light grey;
+            margin:0;
+            padding:0;
+            align-items:center;
+            justify-content:center;
+            min-height:100vh;
+
+        }
+        .form-container{
+            width:90%;
+            max-width:600px;
+            background:azure;
+            border-radius:12px;
+            box-shadow:0 4px 12px rgba(0,0,222,0.1);
+        }
+        .form-name{
+
+        }
+        .row{
+            display:grid;
+            grid-template-columns:1fr 2fr;
+            gap:2px;
+            margin:12px;
+            align-items:center;
+            
+
+        }
+        
+        label{
+             
+
+        }
+        input select{
+            transition:border-color 0.3s;
+            text-align:center;
+
+        }
+        input:focus select:focus{
+            border-color:green;
+        }
+        button:hover{
+            background:blue;
+        }
+        @media(max-width:601px) and (max-width:900px){
+            .row{
+            grid-template-columns:1fr 1.4fr;
+            }
+
+        }
+    </style>
+</head>
+<center>
+<body>
+        <div class="form-container">
+        <div class="form-name">student registration</div><br><br>
+        <div>
+        <form>
+            <div class="row">
+            <label for="name">name:</label>
+            <input type="text" name="name" id="name"></div>
+            <div class="row">
+              <label for="email">email:</label> 
+              <input type="text" name="email" placeholder="enter your email" required></div>
+               <div class="row">
+              <label for="password">password:</label> 
+              <input type="password" name="email" placeholder="enter your password" required></div>
+            
+            <select>
+            <option value="">select your gender</option>
+            <option value="male">male</option>
+            <option value="female">female</option>
+            <option value="other">other</option>
+        </select><br><br>
+       
+<textarea id="hobby" name="your hobbies" rows="5" cols="20"  placeholder=" enter your hobby"></textarea><br><br>
+        <button type="submit">submit</button><br></br>
+    </form>
+    </div>
+    </div>
+   
+</body>
+</center>
+</html>
